@@ -4,6 +4,8 @@
 
 You can support custom geometry and intersection by providing codes with C++ template.
 
+See `TriangleMesh` and `TriangleSAHPred` class in `nanort.h`
+
 The following method is required to implement.
 
 ```
